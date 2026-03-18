@@ -1,0 +1,6 @@
+# base gitignore
+.vscode/
+.idea/
+.vs/
+obj/
+bin/
